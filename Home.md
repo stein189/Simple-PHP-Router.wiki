@@ -1,9 +1,13 @@
 <h1>Simple-PHP-Router wiki</h1>
 
-[Getting started](#install)  
+[Getting started](#getting-started)  
+
 [Usage](#usage)  
-[Wildcard options](#wildcards)  
-[Changelog](#changes)
+
+[Wildcard options](#wildcard-options)  
+
+[Changelog](#changelog)
+
 
 <h2 id="install">Getting started</h2>
 
