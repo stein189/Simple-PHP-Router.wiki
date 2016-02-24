@@ -1,5 +1,3 @@
-<h2 id="install">Getting started</h2>
-
 <b>Step 1 - .htaccess file</b>  
 create an .htaccess file in the root of your project and fill it with the code below:
 ````
